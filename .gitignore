@@ -1,0 +1,10 @@
+# Real personnel exports and outputs never go in git
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.json
+!sample_data/*.xlsx
+CheckIn_PrepKit.backup-*.html
+.superpowers/
+.DS_Store
